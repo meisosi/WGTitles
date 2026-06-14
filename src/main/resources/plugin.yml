@@ -1,0 +1,13 @@
+name: WGTitles
+version: '${version}'
+
+main: org.osya.wGTitles.WGTitles
+api-version: '1.20'
+load: POSTWORLD
+depend: [WorldGuard]
+
+commands:
+  wgtitles:
+    description: "WGTitles plugin commands"
+    usage: "/<command> reload"
+    permission: wgtitles.reload

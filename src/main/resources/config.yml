@@ -1,0 +1,22 @@
+# WGTitles configuration
+# Define region-specific greeting/farewell settings. Region ids are the WorldGuard region IDs.
+# Example:
+# regions:
+#   free_zone:
+#     greeting:
+#       title: "<green>Безопасная зона</green>"
+#       subtitle: "<gray>Торгуйте, смотрите квесты итд.</gray>"
+#       fadeIn: 10
+#       stay: 50
+#       fadeOut: 10
+#       sound: "minecraft:entity.player.levelup"
+#     fareweel:
+#       title: "<green>Покинута безопасная зона</green>"
+#       subtitle: "<gray>Будьте осторожны</gray>"
+#       fadeIn: 10
+#       stay: 50
+#       fadeOut: 10
+#       sound: "minecraft:entity.villager.no"
+
+regions: {}
+
